@@ -1,0 +1,5 @@
+defect_type,positive_images,share_of_images,median_mask_area_px,median_mask_share_of_image
+defect_a,1081,0.0949,472.0,0.0046
+defect_b,313,0.0275,620.0,0.0061
+defect_c,4100,0.3599,2313.0,0.0226
+defect_d,1707,0.1498,5143.0,0.0502

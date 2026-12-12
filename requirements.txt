@@ -1,3 +1,10 @@
-streamlit>=1.36,<2
-numpy>=1.26,<3
-pillow>=10,<12
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
+torch
+segmentation-models-pytorch
+wandb
+jupyter
+pytest
